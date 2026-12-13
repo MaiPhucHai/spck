@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thiết lập cửa hàng — DigitalDrop</title>
+  <meta name="description" content="Hoàn tất thiết lập thương hiệu, logo, màu sắc và giao diện cửa hàng DigitalDrop trong 3 bước.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/setup.css">
+</head>
+<body>
+  <div class="setup-bg" aria-hidden="true"></div>
+
+  <!-- Minimal Top Bar -->
+  <header class="setup-header">
+    <div class="setup-header-inner">
+      <a href="index.html" class="brand" aria-label="Về trang chủ DigitalDrop">
+        <strong>Digital</strong><span>Drop</span>
+      </a>
+      <a href="index.html" class="skip-btn">
+        Bỏ qua thiết lập
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="5" y1="12" x2="19" y2="12"></line>
+          <polyline points="12 5 19 12 12 19"></polyline>
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- Centered 3-Step Progress -->
+  <div class="setup-stepper-wrap">
+    <ol class="setup-stepper" aria-label="Tiến trình thiết lập cửa hàng">
+      <li class="step-item is-active" data-step-ind="1">
+        <span class="step-circle" aria-hidden="true">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+          </svg>
+        </span>
+        <span>Thương hiệu</span>
+      </li>
+      <li class="step-connector" data-conn="1" aria-hidden="true"></li>
+      <li class="step-item" data-step-ind="2">
+        <span class="step-circle" aria-hidden="true">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+          </svg>
+        </span>
+        <span>Giao diện</span>
+      </li>
+      <li class="step-connector" data-conn="2" aria-hidden="true"></li>
+      <li class="step-item" data-step-ind="3">
+        <span class="step-circle" aria-hidden="true">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </span>
+        <span>Hoàn tất</span>
+      </li>
+    </ol>
+  </div>
+
+  <!-- Main Setup Column -->
+  <main class="setup-main">
+    <p class="step-eyebrow" id="stepEyebrow">BƯỚC 1 · TRONG 3</p>
+    <h1 class="step-title" id="stepTitle">Giới thiệu về cửa hàng</h1>
+    <p class="step-subtitle" id="stepSubtitle">Tên, mô tả sản phẩm và logo sẽ là nền tảng để dựng trang bán hàng của bạn.</p>
+
+    <div class="setup-card">
+      <!-- Step 1: Brand Info -->
+      <section class="step-pane is-active" data-pane="1">
+        <div class="field-group">
+          <label for="shopName" class="field-label">Tên cửa hàng</label>
+          <input
+            type="text"
+            id="shopName"
+            class="field-input"
+            placeholder="Ví dụ: Studio Digital"
+          >
+          <div class="field-meta-row">
+            <span id="shopUrlPreview">https://studio-digital.digitaldrop.io.vn</span>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="shopDesc" class="field-label">Bạn bán sản phẩm gì?</label>
+          <p class="field-desc">Vài câu ngắn gọn về sản phẩm và đối tượng khách hàng để định hình nội dung cửa hàng.</p>
+          <textarea
+            id="shopDesc"
+            class="field-textarea"
+            maxlength="600"
+            placeholder="Ví dụ: Tài khoản bản quyền, license key phần mềm và template thiết kế giao tự động 24/7."
+          ></textarea>
+          <div class="field-meta-row">
+            <span>Tối thiểu 10 ký tự.</span>
+            <span id="charCount">0 / 600</span>
+          </div>
+        </div>
+
+        <div class="two-col-row">
+          <div>
+            <span class="field-label">Logo</span>
+            <p class="field-desc">Ảnh vuông hiển thị tốt nhất (PNG, JPG hoặc SVG).</p>
+            <div class="logo-uploader">
+              <div class="logo-preview" id="logoPreview" aria-label="Xem trước logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+                  <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                  <polyline points="21 15 16 10 5 21"></polyline>
+                </svg>
+              </div>
+              <div>
+                <input type="file" id="logoFile" accept="image/png,image/jpeg,image/svg+xml" hidden>
+                <button type="button" class="upload-btn" id="uploadLogoBtn">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="17 8 12 3 7 8"></polyline>
+                    <line x1="12" y1="3" x2="12" y2="15"></line>
+                  </svg>
+                  Tải logo lên
+                </button>
+                <div class="logo-hint">Không bắt buộc.</div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <label for="brandColor" class="field-label">Màu thương hiệu</label>
+            <p class="field-desc">Dùng cho nút bấm, liên kết và điểm nhấn.</p>
+            <div class="color-control">
+              <span class="color-swatch" id="colorSwatch" aria-hidden="true"></span>
+              <span class="color-text" id="colorLabel">Chọn màu</span>
+              <input type="color" id="brandColor" class="color-native" value="#6571FF" aria-label="Chọn màu thương hiệu">
+              <button type="button" class="clear-color-btn" id="clearColorBtn" hidden>Xóa</button>
+            </div>
+            <div class="logo-hint">Để trống để dùng màu mặc định DigitalDrop.</div>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="currency" class="field-label">Đơn vị tiền tệ</label>
+          <p class="field-desc">Đơn vị mặc định hiển thị cho giá sản phẩm trong cửa hàng.</p>
+          <select id="currency" class="field-select">
+            <option value="VND">₫ — VND (Việt Nam Đồng)</option>
+            <option value="USD">$ — USD (Đô la Mỹ)</option>
+            <option value="EUR">€ — EUR (Euro)</option>
+          </select>
+        </div>
+
+        <div class="field-error" id="step1Error" role="alert"></div>
+      </section>
+
+      <!-- Step 2: Storefront Generating / Waiting -> Live Preview -->
+      <section class="step-pane" data-pane="2" aria-live="polite">
+        <div class="build-box" id="buildBox">
+          <div class="build-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z"></path>
+              <path d="M5 3v4M3 5h4M19 17v4M17 19h4"></path>
+            </svg>
+          </div>
+          <h2 class="build-title" id="buildStatus">Đang dàn trang chủ...</h2>
+          <p class="build-desc">Hệ thống đang dựng cửa hàng dựa trên thương hiệu của bạn.</p>
+          <p class="build-hint">Quá trình này thường chỉ mất vài giây.</p>
+          <div class="build-progress" role="progressbar" aria-label="Tiến trình tạo cửa hàng" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="buildProgress">
+            <div class="build-progress-fill" id="buildProgressFill"></div>
+          </div>
+        </div>
+
+        <div class="preview-ready is-hidden" id="previewReady">
+          <div class="preview-ready-head">
+            <div>
+              <div class="preview-ready-title">
+                <span>Cửa hàng của bạn đã sẵn sàng</span>
+                <span class="live-badge">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  Hoạt động
+                </span>
+              </div>
+              <p class="preview-ready-sub" id="previewReadySub">Thiết kế theo thương hiệu: màu sắc, phông chữ, bố cục và nội dung trang chủ.</p>
+            </div>
+            <a href="#preview" class="open-store-btn" id="openStoreBtn">
+              Mở cửa hàng
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+            </a>
+          </div>
+
+          <div class="storefront-frame" id="storefrontFrame">
+            <div class="storefront-scroll">
+              <div class="sf-topbar">Giao hàng tự động cho mọi đơn — không cần chờ đợi</div>
+              <div class="sf-nav">
+                <div class="sf-nav-links">
+                  <span class="is-pill">Trang chủ</span>
+                  <span>Sản phẩm</span>
+                  <span>Đánh giá</span>
+                  <span>FAQ</span>
+                </div>
+                <div class="sf-brand" id="sfBrand">Studio Digital</div>
+                <div class="sf-nav-right">
+                  <span>Tài khoản</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="9" cy="21" r="1"></circle>
+                    <circle cx="20" cy="21" r="1"></circle>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                  </svg>
+                </div>
+              </div>
+
+              <div class="sf-hero">
+                <span class="sf-eyebrow" id="sfEyebrow">Chào mừng đến với Studio Digital</span>
+                <h2 class="sf-headline" id="sfHeadline">Sản phẩm số chọn lọc, <span>giao ngay</span> trong chớp mắt</h2>
+                <p class="sf-sub" id="sfSub">Cung cấp sản phẩm chất lượng cao, thanh toán nhanh chóng và giao hàng tự động 24/7.</p>
+                <div class="sf-actions">
+                  <span class="sf-btn-primary">Xem bộ sưu tập</span>
+                  <span class="sf-btn-secondary">Liên hệ hỗ trợ</span>
+                </div>
+                <div class="sf-trust">
+                  <span>&#10003; Giao tức thì</span>
+                  <span>&#10003; Thanh toán bảo mật</span>
+                  <span>&#10003; Hỗ trợ 24/7</span>
+                </div>
+              </div>
+
+              <div class="sf-products">
+                <div class="sf-product-card">
+                  <div class="sf-product-thumb"></div>
+                  <div class="sf-product-name">Gói Starter</div>
+                  <div class="sf-product-price" data-sf-price>199.000 ₫</div>
+                </div>
+                <div class="sf-product-card">
+                  <div class="sf-product-thumb"></div>
+                  <div class="sf-product-name">Gói Pro License</div>
+                  <div class="sf-product-price" data-sf-price>490.000 ₫</div>
+                </div>
+                <div class="sf-product-card">
+                  <div class="sf-product-thumb"></div>
+                  <div class="sf-product-name">Bộ Template UI</div>
+                  <div class="sf-product-price" data-sf-price>299.000 ₫</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="retry-row">
+            Chưa đúng ý bạn?
+            <button type="button" class="retry-btn" id="retryDesignBtn">Thử bản thiết kế khác</button>
+            <span id="retryCountText">(còn 2 lượt hôm nay)</span>
+          </p>
+
+          <div class="editor-callout">
+            <span class="editor-callout-icon" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z"></path>
+              </svg>
+            </span>
+            <div>
+              <h3>Đây chỉ là điểm khởi đầu</h3>
+              <p>Sau khi hoàn tất thiết lập, bạn có thể mở trình chỉnh sửa giao diện trong bảng điều khiển để thêm mục mới, đổi bố cục và màu sắc bất kỳ lúc nào.</p>
+              <a href="index.html">
+                Mở Trình chỉnh sửa giao diện
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Step 3: Complete -->
+      <section class="step-pane" data-pane="3">
+        <div class="done-box">
+          <div class="done-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </div>
+          <h2>Cửa hàng đã sẵn sàng</h2>
+          <p>Thông tin thương hiệu đã được lưu tạm trên trình duyệt. Bạn có thể đăng nhập hoặc quay về trang chủ để tiếp tục.</p>
+
+          <div class="done-summary">
+            <div class="done-row">
+              <span>Tên cửa hàng</span>
+              <strong id="doneName">-</strong>
+            </div>
+            <div class="done-row">
+              <span>Đường dẫn</span>
+              <strong id="doneUrl">-</strong>
+            </div>
+            <div class="done-row">
+              <span>Tiền tệ</span>
+              <strong id="doneCurrency">-</strong>
+            </div>
+            <div class="done-row">
+              <span>Màu thương hiệu</span>
+              <strong id="doneColor">#6571FF</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Bottom Action Bar -->
+    <div class="setup-actions">
+      <button type="button" class="btn-back" id="backBtn" disabled>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+        Quay lại
+      </button>
+
+      <button type="button" class="btn-next" id="nextBtn">
+        Tạo giao diện cửa hàng
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="5" y1="12" x2="19" y2="12"></line>
+          <polyline points="12 5 19 12 12 19"></polyline>
+        </svg>
+      </button>
+    </div>
+  </main>
+
+  <script src="js/setup.js"></script>
+</body>
+</html>

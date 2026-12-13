@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DigitalDrop — Nền tảng bán sản phẩm số tinh gọn &amp; tin cậy</title>
+  <meta name="description" content="Khởi tạo cửa hàng sản phẩm số, nhận thanh toán tức thì và tự động giao hàng với giao diện thoáng, rõ ràng và bảo mật.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500;100..125,600&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="DigitalDrop Trang chủ">
+        <span class="brand-wordmark"><strong>Digital</strong><span>Drop</span></span>
+      </a>
+
+      <nav aria-label="Điều hướng chính">
+        <ul class="nav-links">
+          <li><a href="#features" class="nav-link">Tính năng</a></li>
+          <li><a href="#preview" class="nav-link">Giao diện</a></li>
+          <li><a href="#workflow" class="nav-link">Quy trình</a></li>
+          <li><a href="#pricing" class="nav-link">Bảng giá</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="login.html" class="nav-login">Đăng nhập</a>
+        <a href="signup.html" class="btn btn-primary">Bắt đầu miễn phí</a>
+      </div>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Mở menu điều hướng"
+        aria-expanded="false"
+        aria-controls="mobileMenu"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="17" x2="20" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <ul class="mobile-menu-list">
+      <li><a href="#features">Tính năng</a></li>
+      <li><a href="#preview">Giao diện</a></li>
+      <li><a href="#workflow">Quy trình</a></li>
+      <li><a href="#pricing">Bảng giá</a></li>
+    </ul>
+    <div class="mobile-menu-actions">
+      <a href="login.html" class="btn btn-secondary">Đăng nhập</a>
+      <a href="signup.html" class="btn btn-primary">Bắt đầu miễn phí</a>
+    </div>
+  </div>
+
+  <main id="top">
+    <div class="ambient-wrapper">
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="container hero-content">
+          <a href="#preview" class="chip hero-chip">
+            <span class="chip-badge">Mới</span>
+            <span>Báo cáo doanh thu thời gian thực &amp; chống gian lận v2</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6"></path>
+            </svg>
+          </a>
+
+          <h1 class="headline-display">Bán sản phẩm số nhanh &amp; gọn</h1>
+
+          <p class="hero-subtitle">
+            Nền tảng giúp bạn mở cửa hàng số trong vài phút, tự động giao hàng sau khi thanh toán và theo dõi tăng trưởng trên một bảng điều khiển sáng sủa, dễ dùng.
+          </p>
+
+          <form class="hero-form" id="heroForm" novalidate>
+            <label for="storeEmail" class="sr-only">Email của bạn</label>
+            <input
+              type="email"
+              id="storeEmail"
+              name="email"
+              class="input"
+              placeholder="Nhập email để tạo cửa hàng miễn phí..."
+              autocomplete="email"
+            >
+            <button type="submit" class="btn btn-primary">Bắt đầu ngay</button>
+          </form>
+          <div class="hero-feedback" id="heroFeedback" role="status" aria-live="polite"></div>
+
+          <div class="hero-trust">
+            <span class="hero-trust-item">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              Không cần thẻ tín dụng
+            </span>
+            <span class="hero-trust-item">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              Phí giao dịch minh bạch
+            </span>
+            <span class="hero-trust-item">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              Giao hàng tự động 24/7
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Multi-Column Dashboard Preview -->
+      <section class="preview-section" id="preview" aria-label="Xem trước bảng điều khiển">
+        <div class="container">
+          <div class="preview-shell reveal">
+            <!-- Left Rail -->
+            <aside class="preview-sidebar" aria-label="Menu bảng điều khiển mô phỏng">
+              <div class="preview-window-dots" aria-hidden="true">
+                <span class="window-dot"></span>
+                <span class="window-dot"></span>
+                <span class="window-dot"></span>
+              </div>
+
+              <div class="preview-store-switcher">
+                <div class="store-avatar" aria-hidden="true">DD</div>
+                <div class="store-meta">
+                  <div class="store-name">Studio Digital</div>
+                  <div class="store-plan">Gói Chuyên nghiệp</div>
+                </div>
+              </div>
+
+              <div class="preview-nav" role="tablist" aria-label="Các mục bảng điều khiển">
+                <button type="button" class="preview-nav-btn is-active" role="tab" aria-selected="true" data-tab="overview">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                    <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                    <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                    <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                  </svg>
+                  Tổng quan
+                </button>
+                <button type="button" class="preview-nav-btn" role="tab" aria-selected="false" data-tab="orders">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <path d="M16 10a4 4 0 0 1-8 0"></path>
+                  </svg>
+                  Đơn hàng
+                </button>
+                <button type="button" class="preview-nav-btn" role="tab" aria-selected="false" data-tab="products">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                  </svg>
+                  Sản phẩm
+                </button>
+                <button type="button" class="preview-nav-btn" role="tab" aria-selected="false" data-tab="customers">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="9" cy="7" r="4"></circle>
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                  </svg>
+                  Khách hàng
+                </button>
+                <button type="button" class="preview-nav-btn" role="tab" aria-selected="false" data-tab="analytics">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="18" y1="20" x2="18" y2="10"></line>
+                    <line x1="12" y1="20" x2="12" y2="4"></line>
+                    <line x1="6" y1="20" x2="6" y2="14"></line>
+                  </svg>
+                  Phân tích
+                </button>
+              </div>
+
+              <div class="preview-sidebar-footer">
+                <div class="label-sm" style="color: var(--on-surface); font-weight: 600;">Tình trạng hệ thống</div>
+                <p>Tất cả cổng thanh toán &amp; webhook hoạt động ổn định (99,98%).</p>
+              </div>
+            </aside>
+
+            <!-- Center Content Canvas -->
+            <div class="preview-main">
+              <div class="preview-topbar">
+                <div class="preview-title-group">
+                  <h3 id="previewHeading">Tổng quan cửa hàng</h3>
+                  <p id="previewSubtitle">Theo dõi doanh thu, đơn hàng và tốc độ tăng trưởng theo thời gian thực.</p>
+                </div>
+
+                <div class="range-pills" role="group" aria-label="Chọn khoảng thời gian">
+                  <button type="button" class="range-pill" data-range="7d">7 ngày</button>
+                  <button type="button" class="range-pill is-active" data-range="30d">30 ngày</button>
+                  <button type="button" class="range-pill" data-range="90d">90 ngày</button>
+                </div>
+              </div>
+
+              <div class="kpi-grid">
+                <div class="kpi-card">
+                  <div class="kpi-label">Doanh thu thuần</div>
+                  <div class="kpi-value-row">
+                    <span class="kpi-value" id="kpiRevenue">128,4 tr ₫</span>
+                    <span class="kpi-delta" id="kpiRevenueDelta">+24,8%</span>
+                  </div>
+                </div>
+                <div class="kpi-card">
+                  <div class="kpi-label">Đơn hàng hoàn tất</div>
+                  <div class="kpi-value-row">
+                    <span class="kpi-value" id="kpiOrders">1.482</span>
+                    <span class="kpi-delta" id="kpiOrdersDelta">+18,2%</span>
+                  </div>
+                </div>
+                <div class="kpi-card">
+                  <div class="kpi-label">Tỷ lệ chuyển đổi</div>
+                  <div class="kpi-value-row">
+                    <span class="kpi-value" id="kpiConv">4,6%</span>
+                    <span class="kpi-delta" id="kpiConvDelta">+0,8%</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="chart-box">
+                <div class="chart-head">
+                  <span>Xu hướng doanh thu</span>
+                  <span id="chartRangeLabel">30 ngày gần nhất</span>
+                </div>
+                <svg class="chart-svg" viewBox="0 0 600 150" preserveAspectRatio="none" role="img" aria-label="Biểu đồ doanh thu tăng trưởng theo thời gian">
+                  <defs>
+                    <linearGradient id="revenueFill" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#7A85FF" stop-opacity="0.26"></stop>
+                      <stop offset="100%" stop-color="#7A85FF" stop-opacity="0"></stop>
+                    </linearGradient>
+                  </defs>
+                  <line class="chart-grid-line" x1="0" y1="30" x2="600" y2="30"></line>
+                  <line class="chart-grid-line" x1="0" y1="75" x2="600" y2="75"></line>
+                  <line class="chart-grid-line" x1="0" y1="120" x2="600" y2="120"></line>
+                  <path id="chartArea" class="chart-area" fill="url(#revenueFill)" d="M0,118 C65,112 95,94 150,88 C210,82 245,98 300,72 C360,44 405,60 460,42 C515,24 555,34 600,18 L600,150 L0,150 Z"></path>
+                  <path id="chartLine" class="chart-line" d="M0,118 C65,112 95,94 150,88 C210,82 245,98 300,72 C360,44 405,60 460,42 C515,24 555,34 600,18"></path>
+                </svg>
+              </div>
+
+              <div class="orders-box">
+                <div class="orders-head">
+                  <span>Đơn hàng gần đây</span>
+                  <a href="#features" class="btn-tertiary">Xem tất cả</a>
+                </div>
+                <table class="orders-table">
+                  <thead>
+                    <tr>
+                      <th>Mã đơn</th>
+                      <th class="col-hide-sm">Khách hàng</th>
+                      <th>Trạng thái</th>
+                      <th class="num">Giá trị</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>#DD-9482</td>
+                      <td class="muted col-hide-sm">minh.nguyen@studio.vn</td>
+                      <td><span class="chip chip-success">Hoàn tất</span></td>
+                      <td class="num">690.000 ₫</td>
+                    </tr>
+                    <tr>
+                      <td>#DD-9481</td>
+                      <td class="muted col-hide-sm">linh.tran@design.co</td>
+                      <td><span class="chip chip-success">Hoàn tất</span></td>
+                      <td class="num">1.290.000 ₫</td>
+                    </tr>
+                    <tr>
+                      <td>#DD-9480</td>
+                      <td class="muted col-hide-sm">hoang.pham@dev.vn</td>
+                      <td><span class="chip chip-warning">Đang xử lý</span></td>
+                      <td class="num">450.000 ₫</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Right Summary Rail -->
+            <aside class="preview-right" aria-label="Tóm tắt cửa hàng">
+              <div>
+                <h4 class="right-panel-title">Sản phẩm bán chạy</h4>
+                <div class="top-product-list">
+                  <div class="top-product-item">
+                    <div class="product-left">
+                      <span class="product-icon" aria-hidden="true">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                          <polyline points="2 17 12 22 22 17"></polyline>
+                          <polyline points="2 12 12 17 22 12"></polyline>
+                        </svg>
+                      </span>
+                      <div>
+                        <div class="product-name">UI Kit Pro 2026</div>
+                        <div class="product-sales">412 lượt mua</div>
+                      </div>
+                    </div>
+                    <span class="product-rev">58,2 tr</span>
+                  </div>
+
+                  <div class="top-product-item">
+                    <div class="product-left">
+                      <span class="product-icon" aria-hidden="true">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                          <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                        </svg>
+                      </span>
+                      <div>
+                        <div class="product-name">License Starter</div>
+                        <div class="product-sales">318 lượt mua</div>
+                      </div>
+                    </div>
+                    <span class="product-rev">39,4 tr</span>
+                  </div>
+
+                  <div class="top-product-item">
+                    <div class="product-left">
+                      <span class="product-icon" aria-hidden="true">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                          <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                        </svg>
+                      </span>
+                      <div>
+                        <div class="product-name">Ebook SaaS Growth</div>
+                        <div class="product-sales">274 lượt mua</div>
+                      </div>
+                    </div>
+                    <span class="product-rev">21,9 tr</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="health-card">
+                <div class="label-sm" style="color: var(--on-surface); font-weight: 600;">Tỷ lệ giao hàng tự động</div>
+                <div class="headline-sm" style="margin-top: 6px;">99,4%</div>
+                <div class="health-meter" aria-hidden="true">
+                  <div class="health-meter-fill"></div>
+                </div>
+                <div class="health-meta">
+                  <span>Trung bình 1,2 giây</span>
+                  <span>24/7</span>
+                </div>
+              </div>
+
+              <div>
+                <h4 class="right-panel-title">Hoạt động mới</h4>
+                <ul class="activity-list">
+                  <li class="activity-item">
+                    <span class="activity-dot success" aria-hidden="true"></span>
+                    <span><strong>#DD-9482</strong> đã giao key tự động qua email.</span>
+                  </li>
+                  <li class="activity-item">
+                    <span class="activity-dot" aria-hidden="true"></span>
+                    <span><strong>Webhook</strong> đồng bộ thành công với Discord.</span>
+                  </li>
+                  <li class="activity-item">
+                    <span class="activity-dot" aria-hidden="true"></span>
+                    <span>Chặn <strong>12 yêu cầu</strong> đáng ngờ trong 24h qua.</span>
+                  </li>
+                </ul>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Trust Metrics Strip -->
+    <section class="metrics-strip" aria-label="Số liệu nổi bật">
+      <div class="container metrics-grid">
+        <div>
+          <div class="metric-value">18.000+</div>
+          <div class="metric-label">Cửa hàng đang hoạt động</div>
+        </div>
+        <div>
+          <div class="metric-value">99,98%</div>
+          <div class="metric-label">Thời gian hoạt động ổn định</div>
+        </div>
+        <div>
+          <div class="metric-value">&lt; 2 giây</div>
+          <div class="metric-label">Tốc độ giao sản phẩm số</div>
+        </div>
+        <div>
+          <div class="metric-value">24/7</div>
+          <div class="metric-label">Bảo vệ giao dịch tự động</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Features Grid -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="chip chip-muted">Tính năng cốt lõi</span>
+          <h2 class="headline-lg" style="margin-top: 16px;">Mọi công cụ để vận hành tự tin</h2>
+          <p>Thiết kế tập trung vào sự rõ ràng và tốc độ, giúp bạn bán hàng nhiều hơn mà không bị rối bởi những cài đặt thừa.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="card card-interactive feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </div>
+            <h3>Giao hàng tự động tức thì</h3>
+            <p>Gửi license key, tệp tải xuống hoặc tài khoản ngay khi thanh toán xác nhận, không cần xử lý thủ công.</p>
+          </article>
+
+          <article class="card card-interactive feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
+                <line x1="1" y1="10" x2="23" y2="10"></line>
+              </svg>
+            </div>
+            <h3>Đa dạng cổng thanh toán</h3>
+            <p>Kết nối linh hoạt thẻ quốc tế, chuyển khoản ngân hàng VietQR, ví điện tử và crypto trên cùng một trang checkout.</p>
+          </article>
+
+          <article class="card card-interactive feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <polyline points="9 12 11 14 15 10"></polyline>
+              </svg>
+            </div>
+            <h3>Chống gian lận thông minh</h3>
+            <p>Tự động phát hiện giao dịch bất thường, giới hạn địa chỉ IP rủi ro và giảm tỷ lệ hoàn tiền ngoài ý muốn.</p>
+          </article>
+
+          <article class="card card-interactive feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+              </svg>
+            </div>
+            <h3>Phân tích doanh thu rõ ràng</h3>
+            <p>Theo dõi sản phẩm bán chạy, tỷ lệ chuyển đổi và giá trị đơn hàng trung bình theo ngày, tháng hoặc quý.</p>
+          </article>
+
+          <article class="card card-interactive feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="3"></circle>
+                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+              </svg>
+            </div>
+            <h3>Tùy biến thương hiệu dễ dàng</h3>
+            <p>Gắn tên miền riêng, điều chỉnh màu sắc và bố cục cửa hàng mà không cần viết mã phức tạp.</p>
+          </article>
+
+          <article class="card card-interactive feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>API &amp; Webhook linh hoạt</h3>
+            <p>Tích hợp nhanh với bot Discord, CRM hoặc hệ thống quản lý kho license của riêng bạn qua REST API.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section" id="workflow">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="chip chip-muted">Quy trình 3 bước</span>
+          <h2 class="headline-lg" style="margin-top: 16px;">Mở bán trong chưa đầy 5 phút</h2>
+          <p>Từ lúc đăng ký đến đơn hàng đầu tiên được giao tự động, mọi bước đều gọn gàng và minh bạch.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="card step-card reveal">
+            <span class="step-number">01</span>
+            <h3>Thêm sản phẩm số</h3>
+            <p>Tải lên tệp, kho key hoặc cấu hình gói đăng ký với giá bán và tồn kho rõ ràng.</p>
+          </article>
+
+          <article class="card step-card reveal">
+            <span class="step-number">02</span>
+            <h3>Kết nối thanh toán</h3>
+            <p>Bật các phương thức phù hợp với khách hàng của bạn và tùy chỉnh trang thanh toán theo thương hiệu.</p>
+          </article>
+
+          <article class="card step-card reveal">
+            <span class="step-number">03</span>
+            <h3>Nhận đơn &amp; tự động giao</h3>
+            <p>Chia sẻ đường dẫn cửa hàng. Hệ thống xác thực thanh toán và giao hàng ngay lập tức 24/7.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Preview -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="chip chip-muted">Bảng giá</span>
+          <h2 class="headline-lg" style="margin-top: 16px;">Đơn giản, minh bạch, dễ mở rộng</h2>
+          <p>Bắt đầu miễn phí và chỉ nâng cấp khi doanh thu cửa hàng của bạn sẵn sàng tăng tốc.</p>
+
+          <div class="billing-toggle-wrap">
+            <div class="billing-toggle" role="group" aria-label="Chu kỳ thanh toán">
+              <button type="button" class="billing-btn is-active" data-billing="monthly">Hàng tháng</button>
+              <button type="button" class="billing-btn" data-billing="yearly">
+                Hàng năm
+                <span class="chip-badge">-20%</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="card pricing-card reveal">
+            <div class="pricing-head">
+              <h3 class="pricing-name">Khởi đầu</h3>
+            </div>
+            <p class="pricing-desc">Phù hợp khi mới bắt đầu bán sản phẩm số.</p>
+            <div class="pricing-price">
+              <span class="price-amount" data-monthly="0 ₫" data-yearly="0 ₫">0 ₫</span>
+              <span class="price-unit">/ tháng</span>
+            </div>
+            <ul class="pricing-features">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Tối đa 25 sản phẩm
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Giao hàng tự động qua email
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Thống kê doanh thu cơ bản
+              </li>
+            </ul>
+            <a href="signup.html" class="btn btn-secondary">Tạo tài khoản miễn phí</a>
+          </article>
+
+          <article class="card pricing-card is-featured reveal">
+            <div class="pricing-head">
+              <h3 class="pricing-name">Chuyên nghiệp</h3>
+              <span class="chip-badge">Phổ biến</span>
+            </div>
+            <p class="pricing-desc">Dành cho cửa hàng đang tăng trưởng ổn định.</p>
+            <div class="pricing-price">
+              <span class="price-amount" data-monthly="399k" data-yearly="319k">399k</span>
+              <span class="price-unit">₫ / tháng</span>
+            </div>
+            <ul class="pricing-features">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Không giới hạn sản phẩm &amp; đơn hàng
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Gắn tên miền riêng &amp; bỏ logo nền tảng
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Chống gian lận &amp; Webhook không giới hạn
+              </li>
+            </ul>
+            <a href="signup.html" class="btn btn-primary">Chọn gói Chuyên nghiệp</a>
+          </article>
+
+          <article class="card pricing-card reveal">
+            <div class="pricing-head">
+              <h3 class="pricing-name">Doanh nghiệp</h3>
+            </div>
+            <p class="pricing-desc">Tùy chỉnh chuyên sâu cho đội ngũ quy mô lớn.</p>
+            <div class="pricing-price">
+              <span class="price-amount" data-monthly="1.290k" data-yearly="1.032k">1.290k</span>
+              <span class="price-unit">₫ / tháng</span>
+            </div>
+            <ul class="pricing-features">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Phân quyền nhiều thành viên quản trị
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                SLA 99,99% &amp; hỗ trợ ưu tiên 1-1
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Tích hợp API tùy chỉnh theo yêu cầu
+              </li>
+            </ul>
+            <a href="login.html" class="btn btn-secondary">Liên hệ tư vấn</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-card reveal">
+          <h2 class="headline-lg">Sẵn sàng ra mắt cửa hàng của bạn?</h2>
+          <p>Tạo tài khoản miễn phí ngay hôm nay và trải nghiệm quy trình bán sản phẩm số tinh gọn, đáng tin cậy.</p>
+          <div class="cta-actions">
+            <a href="signup.html" class="btn btn-primary btn-lg">Bắt đầu miễn phí</a>
+            <a href="#preview" class="btn btn-secondary btn-lg">Xem lại giao diện</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#top" class="brand" aria-label="DigitalDrop Trang chủ">
+            <span class="brand-wordmark"><strong>Digital</strong><span>Drop</span></span>
+          </a>
+          <p>Nền tảng thương mại sản phẩm số với giao diện sáng, rõ ràng và tốc độ cao.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Sản phẩm</h4>
+          <ul>
+            <li><a href="#features">Tính năng</a></li>
+            <li><a href="#preview">Giao diện</a></li>
+            <li><a href="#pricing">Bảng giá</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Hỗ trợ</h4>
+          <ul>
+            <li><a href="#workflow">Hướng dẫn bắt đầu</a></li>
+            <li><a href="#features">Tài liệu API</a></li>
+            <li><a href="login.html">Trạng thái hệ thống</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Tài khoản</h4>
+          <ul>
+            <li><a href="login.html">Đăng nhập</a></li>
+            <li><a href="signup.html">Đăng ký</a></li>
+            <li><a href="#top">Điều khoản &amp; Bảo mật</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 DigitalDrop. Bản quyền thuộc về DigitalDrop.</span>
+        <span>Minh bạch · Tốc độ · Tin cậy</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/index.js"></script>
+</body>
+</html>
