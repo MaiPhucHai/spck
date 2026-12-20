@@ -139,12 +139,6 @@
     { accent: '#0F766E', bg: '#F2FAF9', title: 'Cửa hàng số hiện đại, <span>tin cậy</span> từng đơn hàng' }
   ];
 
-  const pricesByCurrency = {
-    VND: ['199.000 ₫', '490.000 ₫', '299.000 ₫'],
-    USD: ['$9.00', '$19.00', '$14.00'],
-    EUR: ['€8.00', '€18.00', '€12.00']
-  };
-
   const renderStorefrontPreview = () => {
     const preset = variants[variantIdx % variants.length];
     const accent = variantIdx === 0 && state.brandColor ? state.brandColor : preset.accent;
@@ -173,11 +167,6 @@
     if (sfSub) sfSub.textContent = state.description || 'Cung cấp sản phẩm chất lượng cao, thanh toán nhanh chóng và giao hàng tự động 24/7.';
     if (previewReadySub) previewReadySub.textContent = `Thiết kế cho ${state.storeName || 'Studio Digital'}: màu sắc, phông chữ, bố cục và nội dung trang chủ.`;
     if (openStoreBtn) openStoreBtn.setAttribute('href', `https://${state.slug}.digitaldrop.io.vn`);
-
-    const prices = pricesByCurrency[state.currency] || pricesByCurrency.VND;
-    document.querySelectorAll('[data-sf-price]').forEach((el, i) => {
-      if (prices[i]) el.textContent = prices[i];
-    });
   };
 
   const stopBuild = () => {
@@ -262,7 +251,7 @@
       eyebrow: 'BƯỚC 3 · TRONG 3',
       title: 'Thiết lập hoàn tất',
       subtitle: 'Mọi thông tin cửa hàng của bạn đã sẵn sàng.',
-      next: 'Về trang chủ'
+      next: 'Vào bảng điều khiển'
     }
   };
 
@@ -347,7 +336,21 @@
         return;
       }
 
-      window.location.href = 'index.html';
+      try {
+        localStorage.setItem(
+          'digitaldrop_store',
+          JSON.stringify({
+            storeName: state.storeName,
+            slug: state.slug,
+            currency: state.currency,
+            brandColor: state.brandColor,
+            email: params.get('email') || ''
+          })
+        );
+      } catch {
+        // ignore storage restrictions
+      }
+      window.location.href = 'dashboard.html';
     });
   }
 })();

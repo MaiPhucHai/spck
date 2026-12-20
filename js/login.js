@@ -54,7 +54,13 @@
         return;
       }
 
-      showMessage(successBox, 'Đăng nhập hợp lệ (demo tĩnh). Đang chờ kết nối backend xác thực.');
+      try {
+        const existing = JSON.parse(localStorage.getItem('digitaldrop_store') || '{}');
+        localStorage.setItem('digitaldrop_store', JSON.stringify({ ...existing, email }));
+      } catch {
+        // ignore storage restrictions
+      }
+      window.location.href = 'dashboard.html';
     });
   }
 
